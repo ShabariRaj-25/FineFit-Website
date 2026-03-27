@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us — Finefit Chairs</title>
+  <meta name="description" content="Learn about Finefit and founder Rajan Babu — 20+ years of manufacturing premium rolling chairs in Choolaimedu, Chennai." />
+<meta name="keywords" content="Finefit about, Rajan Babu chairs, rolling chair manufacturer Chennai, Choolaimedu chair shop" />
+<meta name="author" content="Rajan Babu — Finefit" />
+<meta property="og:title" content="About Us — Finefit Chairs Chennai" />
+<meta property="og:description" content="20+ years of manufacturing premium rolling chairs in Chennai by founder Rajan Babu." />
+<meta property="og:type" content="website" />
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* ── TIMELINE ── */
+    .timeline { display:flex; flex-direction:column; gap:0; margin-top:3rem; position:relative; }
+    .timeline::before {
+      content:''; position:absolute; left:28px; top:0; bottom:0; width:2px;
+      background:linear-gradient(180deg, var(--accent), var(--accent2), transparent);
+    }
+    .timeline-item { display:flex; gap:2rem; padding-bottom:2.5rem; position:relative; }
+    .timeline-dot {
+      width:58px; height:58px; border-radius:50%; flex-shrink:0;
+      background:rgba(47,156,245,0.1); border:2px solid var(--accent);
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--fh); font-size:0.72rem; font-weight:800;
+      color:var(--accent); z-index:1; letter-spacing:-0.03em; text-align:center;
+    }
+    .timeline-content { padding-top:0.8rem; }
+    .timeline-content h3 { font-family:var(--fh); font-size:1.05rem; font-weight:700; margin-bottom:0.3rem; }
+    .timeline-content p { color:var(--muted); font-size:0.88rem; line-height:1.65; }
+
+    /* ── FOUNDER ── */
+    .founder-section { background:var(--bg2); padding:6rem 6vw; }
+    .founder-grid { display:grid; grid-template-columns:1fr 2fr; gap:4rem; align-items:center; max-width:1200px; margin:0 auto; }
+    .founder-photo-wrap { display:flex; flex-direction:column; align-items:center; gap:1.5rem; }
+    .founder-photo {
+      width:220px; height:220px; border-radius:50%;
+      background:linear-gradient(135deg,rgba(47,156,245,0.15),rgba(10,240,196,0.1));
+      border:3px solid var(--accent);
+      display:flex; align-items:center; justify-content:center;
+      box-shadow:0 0 50px rgba(47,156,245,0.2); overflow:hidden; position:relative;
+    }
+    .founder-photo::before {
+      content:''; position:absolute; inset:-3px; border-radius:50%;
+      background:linear-gradient(135deg,var(--accent),var(--accent2)); z-index:-1;
+    }
+    .founder-initials {
+      font-family:var(--fh); font-size:3.8rem; font-weight:800;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+    }
+    .founder-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; border-radius:50%; }
+    .founder-name-card {
+      text-align:center; background:var(--bg3); border:1px solid var(--border);
+      border-radius:14px; padding:1.2rem 1.8rem; width:100%;
+    }
+    .founder-name { font-family:var(--fh); font-size:1.15rem; font-weight:800; margin-bottom:0.2rem; }
+    .founder-role { color:var(--accent); font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.06em; }
+    .founder-exp { color:var(--muted); font-size:0.8rem; margin-top:0.4rem; }
+    .founder-story { display:flex; flex-direction:column; gap:1.5rem; }
+    .founder-story h2 { font-family:var(--fh); font-size:clamp(1.8rem,3vw,2.6rem); font-weight:800; letter-spacing:-0.03em; line-height:1.1; }
+    .founder-story p { color:var(--muted); line-height:1.8; font-size:0.98rem; }
+    .founder-story p strong { color:var(--text); }
+    .quote-block {
+      border-left:3px solid var(--accent); padding:1rem 1.5rem;
+      background:rgba(47,156,245,0.05); border-radius:0 10px 10px 0;
+      font-style:italic; color:var(--text); font-size:1rem; line-height:1.7;
+    }
+    .quote-block span { display:block; margin-top:0.6rem; color:var(--accent); font-size:0.82rem; font-weight:600; font-style:normal; }
+
+    /* ── MANUFACTURING ── */
+    .mfg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+    .mfg-card {
+      background:var(--bg2); border:1px solid var(--border);
+      border-radius:18px; padding:2rem; transition:all 0.3s; position:relative; overflow:hidden;
+    }
+    .mfg-card::after {
+      content:attr(data-num); position:absolute; bottom:-10px; right:10px;
+      font-family:var(--fh); font-size:5rem; font-weight:800;
+      color:rgba(47,156,245,0.05); line-height:1; pointer-events:none;
+    }
+    .mfg-card:hover { border-color:rgba(47,156,245,0.35); transform:translateY(-4px); box-shadow:0 12px 40px rgba(47,156,245,0.08); }
+    .mfg-icon { font-size:2rem; margin-bottom:1rem; }
+    .mfg-card h3 { font-family:var(--fh); font-size:1.05rem; font-weight:700; margin-bottom:0.6rem; }
+    .mfg-card p { color:var(--muted); font-size:0.87rem; line-height:1.7; }
+
+    /* ── STATS BAND ── */
+    .stats-band { background:var(--bg3); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:3.5rem 6vw; }
+    .stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; max-width:1200px; margin:0 auto; text-align:center; }
+    .stat-big { font-family:var(--fh); font-size:3rem; font-weight:800; line-height:1; background:linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+    .stat-desc { color:var(--muted); font-size:0.85rem; margin-top:0.4rem; text-transform:uppercase; letter-spacing:0.05em; }
+
+    /* ── VALUES ── */
+    .values-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+    .value-card { background:var(--bg3); border:1px solid var(--border); border-radius:18px; padding:2rem; transition:all 0.3s; }
+    .value-card:hover { border-color:rgba(47,156,245,0.35); transform:translateY(-4px); box-shadow:0 12px 40px rgba(47,156,245,0.08); }
+    .value-num { font-family:var(--fh); font-size:2.5rem; font-weight:800; color:rgba(47,156,245,0.15); margin-bottom:0.8rem; line-height:1; }
+    .value-card h3 { font-family:var(--fh); font-size:1.05rem; font-weight:700; margin-bottom:0.5rem; }
+    .value-card p { color:var(--muted); font-size:0.87rem; line-height:1.7; }
+
+    /* ── CTA ── */
+    .cta-section { background:var(--bg); padding:5rem 6vw; text-align:center; }
+    .cta-box { max-width:700px; margin:0 auto; background:linear-gradient(135deg,rgba(47,156,245,0.1),rgba(10,240,196,0.05)); border:1px solid var(--border); border-radius:24px; padding:3.5rem; }
+    .cta-box h2 { font-family:var(--fh); font-size:clamp(1.6rem,3vw,2.4rem); font-weight:800; letter-spacing:-0.03em; margin-bottom:1rem; }
+    .cta-box p { color:var(--muted); font-size:1rem; line-height:1.7; margin-bottom:2rem; }
+    .cta-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+
+    @media(max-width:900px) {
+      .founder-grid { grid-template-columns:1fr; }
+      .mfg-grid { grid-template-columns:1fr 1fr; }
+      .values-grid { grid-template-columns:1fr 1fr; }
+      .stats-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:600px) {
+      .mfg-grid, .values-grid { grid-template-columns:1fr; }
+      .timeline::before { left:26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Finefit" height="42" />
+      Fine<span>fit</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn-nav">Get a Quote</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="services.html" onclick="toggleMenu()">Services</a>
+    <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  </div>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="hero-bg"></div>
+    <div class="grid-lines"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>→</span>
+        <span>About Us</span>
+      </div>
+      <div class="section-tag">Our Story</div>
+      <h1 class="page-title">Built on <span class="hl">Passion.</span><br>Backed by <span class="hl2">20+ Years.</span></h1>
+      <p class="page-subtitle">Finefit is not just a chair company. It's a legacy of craftsmanship, quality and care — built from the ground up in Chennai by one dedicated founder.</p>
+    </div>
+  </section>
+
+  <!-- ── STATS BAND ── -->
+  <div class="stats-band">
+    <div class="stats-grid">
+      <div class="reveal"><div class="stat-big">20+</div><div class="stat-desc">Years in Business</div></div>
+      <div class="reveal"><div class="stat-big">500+</div><div class="stat-desc">Chairs Delivered</div></div>
+      <div class="reveal"><div class="stat-big">300+</div><div class="stat-desc">Happy Clients</div></div>
+      <div class="reveal"><div class="stat-big">100%</div><div class="stat-desc">Self Manufactured</div></div>
+    </div>
+  </div>
+
+  <!-- ── FOUNDER SECTION ── -->
+  <section class="founder-section">
+    <div class="founder-grid">
+      <div class="founder-photo-wrap reveal">
+        <div class="founder-photo">
+          <img src="images/founder.jpg" alt="Rajan Babu — Founder of Finefit" />
+        </div>
+        <div class="founder-name-card">
+          <div class="founder-name">Rajan Babu</div>
+          <div class="founder-role">Founder &amp; Owner</div>
+          <div class="founder-exp">20+ Years of Excellence</div>
+        </div>
+      </div>
+      <div class="founder-story reveal">
+        <div>
+          <div class="section-tag">Meet the Founder</div>
+          <h2>The Man Behind <span class="hl">Every Chair</span></h2>
+        </div>
+        <p><strong>Finefit</strong> was born from the vision of one man — <strong>Rajan Babu</strong>, a craftsman at heart who believed that a great chair can change how people work, live and feel every single day.</p>
+        <p>Over <strong>20 years ago</strong>, Rajan Babu started Finefit in the heart of <strong>Choolaimedu, Chennai</strong> with a simple but powerful idea — why buy ordinary when you can build extraordinary? Instead of reselling branded chairs, he chose to <strong>manufacture every chair himself</strong>, with full control over quality, design and durability.</p>
+        <p>Today, Finefit chairs are trusted by <strong>corporates, offices and homes</strong> across Chennai. Every single chair that leaves the workshop carries the mark of his 20 years of expertise — built to last, built to support, built with pride.</p>
+        <div class="quote-block">
+          "We don't just make chairs. We make the place where people do their best work."
+          <span>— Rajan Babu, Founder of Finefit</span>
+        </div>
+        <div class="about-pills">
+          <span class="pill">🏭 Self Manufactured</span>
+          <span class="pill">📍 Chennai Based</span>
+          <span class="pill">🪑 Rolling Chairs</span>
+          <span class="pill">🏢 Corporate Supply</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHAT MAKES US SPECIAL ── -->
+  <section style="background:var(--bg); padding:6rem 6vw;">
+    <div class="section-inner">
+      <div style="text-align:center; max-width:600px; margin:0 auto;" class="reveal">
+        <div class="section-tag">What Makes Us Special</div>
+        <h2 class="section-title">We Don't Sell Chairs.<br><span class="hl">We Build Them.</span></h2>
+        <p class="section-sub" style="margin:0 auto;">Finefit is the brand. Every chair is designed, manufactured and quality-checked in-house — no middlemen, no compromises.</p>
+      </div>
+      <div class="mfg-grid">
+        <div class="mfg-card reveal" data-num="01">
+          <div class="mfg-icon">🔩</div>
+          <h3>In-House Manufacturing</h3>
+          <p>Every Finefit chair is built from scratch in our own workshop. We control every part — from the frame to the wheels — ensuring unmatched quality at every step.</p>
+        </div>
+        <div class="mfg-card reveal" data-num="02">
+          <div class="mfg-icon">🎨</div>
+          <h3>Custom Made to Order</h3>
+          <p>Need a specific size, color or style? We build chairs to your exact requirement. Corporate bulk orders with custom specifications are always welcome.</p>
+        </div>
+        <div class="mfg-card reveal" data-num="03">
+          <div class="mfg-icon">✅</div>
+          <h3>Strict Quality Checks</h3>
+          <p>Every chair passes quality tests before delivery. We check durability, comfort and stability — because your satisfaction is our reputation.</p>
+        </div>
+        <div class="mfg-card reveal" data-num="04">
+          <div class="mfg-icon">💰</div>
+          <h3>Honest Pricing</h3>
+          <p>No brand premium. No middlemen. Because we manufacture ourselves, we pass the savings directly to you — premium quality at fair prices.</p>
+        </div>
+        <div class="mfg-card reveal" data-num="05">
+          <div class="mfg-icon">🔧</div>
+          <h3>Full After-Sales Support</h3>
+          <p>We stand behind every chair we make. Our repair and spare parts service means your Finefit chair will last for years with our complete support.</p>
+        </div>
+        <div class="mfg-card reveal" data-num="06">
+          <div class="mfg-icon">🚚</div>
+          <h3>Direct Delivery</h3>
+          <p>We deliver directly from our workshop to your doorstep across Chennai. Fast, careful and personal — every single time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── JOURNEY TIMELINE ── -->
+  <section style="background:var(--bg2); padding:6rem 6vw;">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Our Journey</div>
+        <h2 class="section-title">20+ Years of <span class="hl">Building Trust</span></h2>
+        <p class="section-sub">From a small workshop in Choolaimedu to a trusted name in ergonomic seating across Chennai.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2004</div>
+          <div class="timeline-content">
+            <h3>Finefit is Founded</h3>
+            <p>Rajan Babu starts Finefit in Choolaimedu, Chennai with a vision to manufacture high quality rolling chairs locally — built by hand, built to last.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2008</div>
+          <div class="timeline-content">
+            <h3>First Corporate Orders</h3>
+            <p>Word spreads across Chennai. Finefit begins supplying rolling chairs to corporate offices and businesses, building a reputation for reliability and comfort.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2013</div>
+          <div class="timeline-content">
+            <h3>Expanding to Repairs &amp; Parts</h3>
+            <p>Finefit adds chair repair and genuine spare parts services — becoming a complete one-stop solution for everything rolling chair related in Chennai.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2018</div>
+          <div class="timeline-content">
+            <h3>500+ Chairs Milestone</h3>
+            <p>Finefit crosses 500 chairs delivered across homes, offices and institutions across Tamil Nadu — a milestone built entirely on trust and word-of-mouth.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2025</div>
+          <div class="timeline-content">
+            <h3>Going Digital</h3>
+            <p>Finefit launches its official website — bringing 20+ years of craftsmanship online so customers across Chennai can discover, order and connect easily.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VALUES ── -->
+  <section style="background:var(--bg); padding:6rem 6vw;">
+    <div class="section-inner">
+      <div style="text-align:center; max-width:580px; margin:0 auto;" class="reveal">
+        <div class="section-tag">Our Values</div>
+        <h2 class="section-title">What We <span class="hl">Stand For</span></h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-num">01</div>
+          <h3>Craftsmanship First</h3>
+          <p>Every chair is built with the same attention to detail as the first one Rajan Babu ever made. Quality is never compromised, no matter the order size.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-num">02</div>
+          <h3>Transparency Always</h3>
+          <p>No hidden charges, no false promises. We tell you exactly what you're getting and exactly what it costs — always honest, always fair.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-num">03</div>
+          <h3>Customer for Life</h3>
+          <p>We don't just sell you a chair and forget you. Our repair and support services mean we're with you for the full life of every chair we build.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta-section">
+    <div class="cta-box reveal">
+      <div class="section-tag" style="margin:0 auto 1.2rem;">Ready to Experience Finefit?</div>
+      <h2>Get a Chair Built <span class="hl">Just for You</span></h2>
+      <p>Whether you need one chair for your home office or a hundred for your corporate floor — Rajan Babu and the Finefit team are ready to help you find the perfect fit.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn-p">Contact Us →</a>
+        <a href="services.html" class="btn-o">View Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+ <footer>
+    <div class="footer-inner">
+
+      <!-- Footer Top CTA Band -->
+      <div class="footer-cta reveal">
+        <div class="footer-cta-left">
+          <h3>Ready to upgrade your workspace?</h3>
+          <p>Get a free consultation with our chair experts today.</p>
+        </div>
+        <a href="contact.html" class="btn-p">Contact Us →</a>
+      </div>
+
+      <!-- Footer Main -->
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+  <img src="images/logo.svg" alt="Finefit" height="34" />
+  Fine<span>fit</span>
+</a>
+          <p>Premium rolling chairs, expert repair services, and genuine spare parts — all in one place. Your comfort is our business.</p>
+          <!-- Contact Pills -->
+          <div class="footer-contact-pills">
+            <a href="tel:+919383745014" class="footer-pill">📞 +91 93837 45014</a>
+            <a href="mailto:finefitchairsservices@gmail.com" class="footer-pill">📧 finefitchairsservices@gmail.com</a>
+            <div class="footer-pill">📍NO.26/26A, Anna Nedum Pathai,<Br> Choolaimedu, Chennai — 600094<br>Tamil Nadu, India</div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="about.html">👥 About Us</a></li>
+            <li><a href="services.html">⚙️ Services</a></li>
+            <li><a href="contact.html">📬 Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="services.html">🪑 Chair Sales</a></li>
+            <li><a href="services.html">🔧 Repair & Fix</a></li>
+            <li><a href="services.html">📦 Spare Parts</a></li>
+            <li><a href="services.html">🏢 Bulk Orders</a></li>
+            <li><a href="services.html">🚚 Home Delivery</a></li>
+            <li><a href="services.html">💬 Free Consultation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Business Hours</h4>
+          <ul class="hours-list">
+            <li><span>Monday – Saturday</span><span class="open">9AM – 7PM</span></li>
+            <li><span>Sunday</span><span class="open">9AM – 5PM</span></li>
+          </ul>
+          <div class="footer-badge">
+            <span class="badge-dot"></span> We're Open Now
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2026 <span>Finefit</span>. All rights reserved. Made with ❤️ in Chennai.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="contact.html">Support</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
